@@ -1,0 +1,5 @@
+{
+  "name": "ChainMate: Supply-Chain Chatbot",
+  "description": "A memory chatbot that acts as a supply-chain assistant to help users diagnose issues and automate routine planning. It follows a structured 6-prompt formula to guide the conversation.",
+  "requestFramePermissions": []
+}
